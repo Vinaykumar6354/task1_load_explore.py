@@ -1,0 +1,36 @@
+import pandas as pd
+
+# Load the dataset
+df = pd.read_csv("ai_learning_lab.csv")
+
+# Print the shape of the dataset
+print("Shape of the dataset:")
+print(df.shape)
+
+# Print the first 5 rows
+print("\nFirst 5 rows:")
+print(df.head())
+
+# Print all column names
+print("\nColumn Names:")
+print(df.columns.tolist())
+
+# Print data types using .info()
+print("\nDataset Information:")
+df.info()
+
+# Print missing value count for each column
+print("\nMissing Values Count:")
+print(df.isnull().sum())
+
+# Print the number of duplicate rows
+print("\nNumber of Duplicate Rows:")
+print(df.duplicated().sum())
+
+# Print value counts of the topic column
+print("\nValue Counts for 'topic' Column:")
+print(df["topic"].value_counts())
+
+# Print value counts of the attendance column
+print("\nValue Counts for 'attendance' Column:")
+print(df["attendance"].value_counts())
